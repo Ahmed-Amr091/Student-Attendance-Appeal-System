@@ -3,17 +3,8 @@
 
 #include <iostream>
 #include <string>
+#include "Appeal.hpp"
 using namespace std;
-
-struct Appeal {
-    int id;
-  string studentName;
-  string courseCode;
-  string reason;
-  string date;
-  string status;
-};
-
 struct Node {
  Appeal data;
  Node* next;
@@ -101,14 +92,14 @@ bool pop(Appeal& removedItem) {
     }
 
  void display() {
-  if (top == NULL) 
+  if (top == NULL) {
   cout << "Stack is empty" << endl;
    return;
-   
+  }
    Node* curr = top;
     while (curr != NULL) {
    cout << "ID: " << curr->data.id
-    << " | Student: " << curr->data.studentName
+    << " | Student: " << curr->data.StudentName
     << " | Status: " << curr->data.status << endl;
      curr = curr->next;
         }
