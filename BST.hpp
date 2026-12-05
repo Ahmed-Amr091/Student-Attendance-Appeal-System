@@ -119,7 +119,7 @@ class BST
 public:
     BST() = default;
     BST(BST &) = delete;
-    BST &operator = (BST &) = delete;
+    BST &operator=(BST &) = delete;
     ~BST()
     {
         destroy(Root);
