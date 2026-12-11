@@ -1,6 +1,6 @@
-#include <Appeal.hpp>
+#include "Appeal.hpp"
+#include "BST.h"
 #include <iostream>
-#include <BST.h>
 using namespace std;
 int main()
 {

@@ -1,4 +1,5 @@
-#include <Appeal.hpp>
+#pragma once
+#include "Appeal.hpp"
 #include <iostream>
 using namespace std;
 
