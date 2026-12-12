@@ -6,6 +6,14 @@ A menu-driven C++ console application that manages student attendance appeals. S
 
 All four data structures are implemented manually, with no `std::stack`, `std::queue`, `std::list`, or `std::map`.
 
+## Build and run
+
+Requires g++ with C++17. From the project folder:
+
+```
+g++ -std=c++17 -o appeal MAIN.cpp
+```
+
 ## Data structures and their roles
 
 | Structure | Class (file) | Role in the system |
