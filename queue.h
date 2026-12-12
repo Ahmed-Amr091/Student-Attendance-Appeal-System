@@ -2,7 +2,7 @@
 #define QUEUE_H
 #include <iostream>
 #include <string>
-#include "Appeal.h"
+#include "Appeal.hpp"
 using namespace std;
 struct QueueNode {
     Appeal data;
@@ -103,7 +103,11 @@ public:
         QueueNode*current = frontPtr;
         int index =1;
         while(current!=nullptr){
-            cout<<index<<".[Appeal ID:"<<current->data.appealID<<"| student ID:"<<current->data.studentID<<"|Course:"<<current->data.courseCode<<"|Date:"<<current->data.date<<"|status:"<<current->data.status<<"]\n";
+            cout<<index<<".[Appeal ID:"<<current->data.id
+            <<"| student ID:"<<current->data.id
+            <<"|Course:"<<current->data.course
+            <<"|Date:"<<current->data.date
+            <<"|status:"<<current->data.status<<"]\n";
             index++;
             current = current->next;
         }
