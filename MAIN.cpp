@@ -44,6 +44,11 @@ void submitAppeal(BST &tree, AppealList &list, AppealQueue &queue)
         Appeal a;
         cout << "Enter appeal id " << endl;
         a.id = readInt();
+        if (tree.Search(a.id) != NULL)
+        {
+                cout << "ID already exists " << endl;
+                return;
+        }
         cout << "Enter student name " << endl;
         getline(cin, a.StudentName);
         cout << "Enter course " << endl;
