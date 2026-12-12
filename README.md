@@ -38,20 +38,6 @@ All four data structures are implemented manually, with no `std::stack`, `std::q
 3. **Search (2):** the BST finds an appeal by ID without scanning every record.
 4. **Delete (3):** the record is removed from the BST, the linked list, and the stack so the structures stay consistent.
 
-## Project structure
-
-```
-Student-Attendance-Appeal-System/
-    README.md
-    Source_Code/
-        MAIN.cpp
-        Appeal.hpp
-        Stack.h
-        queue.h
-        LinkedList.hpp
-        BST.h
-    Screenshots/
-```
 ## Complexity
 
 | Operation | Structure | Time |
