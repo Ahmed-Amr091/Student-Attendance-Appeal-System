@@ -151,6 +151,7 @@ void reviewNextAppeal(AppealQueue &queue, Stack &stack, BST &tree, AppealList &l
         Appeal *t = tree.Search(a.id);
         if (t != NULL)
                 t->status = a.status;
+        list.UpdateStatus(a.id, a.status);
         stack.push(a);
         cout << "Appeal reviewed successfully " << endl;
 }
