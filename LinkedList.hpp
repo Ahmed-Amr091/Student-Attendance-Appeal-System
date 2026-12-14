@@ -92,18 +92,15 @@ public:
 
     bool Remove(int id)
     {
-        // Case 1: empty list
         if (Head == nullptr)
         {
             return false;
         }
-
-        // Case 2: the head is the target
         if (Head->Data.id == id)
         {
             Node *temp = Head;
             Head = Head->Next;
-            if (Head == nullptr) // the list had only one node
+            if (Head == nullptr)
             {
                 Tail = nullptr;
             }
@@ -173,7 +170,6 @@ public:
             }
         }
     }
-
 
     void SortByID()
     {
