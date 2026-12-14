@@ -116,8 +116,7 @@ public:
             if (curr->Data.id == id)
             {
                 prev->Next = curr->Next;
-                if (curr == Tail) // removed the last node
-                {
+                if (curr == Tail)                {
                     Tail = prev;
                 }
                 delete curr;
