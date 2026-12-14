@@ -85,7 +85,7 @@ void searchAppeal(BST &tree)
                 cout << "Appeal not found " << endl;
         }
 }
-void deleteRecord(BST &tree, AppealList &list, AppealQueue &queue, Stack &stack)
+void deleteRecord(BST &tree, AppealList &list, Stack &stack)
 {
         int id;
         cout << "Enter id to delete " << endl;
@@ -136,7 +136,14 @@ void reviewNextAppeal(AppealQueue &queue, Stack &stack, BST &tree, AppealList &l
         {
                 cout << "Approve (A) or Reject (R)? " << endl;
                 getline(cin, input);
-                c = input.empty() ? ' ' : input[0];
+                if (input.empty())
+                {
+                        c = ' ';
+                }
+                else{
+                        c = input[0];
+                }
+                
         } while (c != 'A' && c != 'a' && c != 'R' && c != 'r');
 
         if (c == 'A' || c == 'a')
@@ -181,7 +188,7 @@ int main()
                         searchAppeal(tree);
                         break;
                 case 3:
-                        deleteRecord(tree, list, queue, stack);
+                        deleteRecord(tree, list, stack);
                         break;
                 case 4:
                         showSortedByID(tree);
